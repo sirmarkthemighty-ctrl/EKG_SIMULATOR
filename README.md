@@ -8,14 +8,16 @@ a picture of the heart and its conduction system, the electrodes on the body, an
 
 ## How the tracing is made
 
-Since version 2.0.9 the ventricles and atria are a three-dimensional mesh of about 1,100 patches in their
+The ventricles and atria are a three-dimensional mesh of 2,342 patches (since version 2.0.21) in their
 real shape and position in the chest. The wave enters where the conduction system delivers it and spreads
 through the muscle; each patch runs its own action potential; the ECG is the voltage difference between
 touching patches, read by each electrode from where it sits. The *Mesh* view in the heart panel shows it.
 
-The simulator is scored against real ECGs from PTB-XL (Wagner et al. 2020) and PTB-XL+ (Strodthoff et al.
-2023), both CC BY 4.0. On the half of PTB-XL the model was never fitted to, 94.8% of measurements fall inside
-the range of the matching group of real ECGs. The app contains no PTB-XL data.
+The simulator was compared with real ECGs from PTB-XL (Wagner et al. 2020) and PTB-XL+ (Strodthoff et al.
+2023), both CC BY 4.0. **All earlier measurement scores were withdrawn on 30 November 2026 (v2.0.31).** They used
+the model's activation time, not a QRS measured on the tracing. The test half of PTB-XL was also not independent.
+There is no valid measurement score at the moment, and the QRS in right bundle branch block is still too narrow.
+See the *Accuracy* button. The app contains no PTB-XL or MIMIC-IV-ECG data.
 
 It is a teaching aid for healthcare professionals, not a diagnostic device and not a substitute for clinical judgement.
 
